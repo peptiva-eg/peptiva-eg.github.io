@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#071a3d">
+<title>PEPTIVA | Sports Nutrition</title>
+<link rel="icon" type="image/jpeg" href="assets/peptiva-icon.jpg">
+<meta name="claude:search" content="Arabic online catalog for the PEPTIVA sports nutrition store. Shoppers browse 82 supplements by category, search by brand, product or flavor, see prices in Egyptian pounds, fill a cart and send the order on WhatsApp. White and navy right-to-left storefront with a large English slogan, the store logo among product tubs, and product photo cards.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;700&family=Saira:ital,wght@0,700;1,800&display=swap">
+<style>
+:root{color-scheme:light;--navy:#071a3d;--blue:#0a56c2;--ink:#0b1730;--muted:#5a6478;--line:#e1e4ea;--soft:#f5f6f8;--display:Saira,'Arial Black',Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 Alexandria,Tahoma,Arial,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid #5b9dff;outline-offset:2px}
+.box{max-width:1240px;margin:auto;padding-inline:20px}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;font:italic 800 25px/1 var(--display);color:var(--navy)}.brand img{width:44px;height:44px;border-radius:50%;object-fit:cover}
+nav{display:flex;gap:26px;font-size:15px}nav a:hover{color:var(--blue)}
+.actions{display:flex;gap:8px}.ib{position:relative;display:flex;align-items:center;gap:8px;height:44px;padding:0 15px;border:1px solid var(--line);background:#fff;border-radius:8px;font-size:14px}.ib:hover{border-color:var(--navy)}.ib svg{flex:none;width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ib.cart{background:var(--navy);border-color:var(--navy);color:#fff}.count{min-width:22px;height:22px;padding:0 6px;border-radius:11px;background:#fff;color:var(--navy);font-size:13px;font-weight:700;line-height:22px;text-align:center}
+.hero{text-align:center;padding-top:clamp(30px,5vw,60px);overflow:hidden}
+h1{margin:0;font:italic 800 clamp(28px,8vw,72px)/1 var(--display);letter-spacing:-.015em;color:var(--navy)}
+.hero p{max-width:560px;margin:18px auto 24px;color:var(--muted);font-size:17px}
+.cta{display:inline-flex;align-items:center;height:52px;padding:0 34px;background:var(--blue);color:#fff;border-radius:8px;font-weight:700}.cta:hover{background:var(--navy)}
+.lineup{display:flex;align-items:flex-end;justify-content:center;gap:clamp(6px,1.8vw,26px);margin-top:clamp(22px,3vw,36px);position:relative;z-index:1}
+.lineup img{display:block;object-fit:contain;object-position:bottom}.lineup .tub{width:15%;height:clamp(110px,18vw,225px)}.lineup .tub.in{height:clamp(130px,22vw,280px)}
+.lineup .logo{width:clamp(190px,34vw,430px);padding-bottom:12px}
+.cats{background:var(--navy);color:#fff}.cats .box{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.cats a{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:20px 16px;border-inline-start:1px solid #243860;font-weight:700;font-size:17px}.cats a:first-child{border:0}.cats a:hover{background:var(--blue)}.cats span{font-weight:400;font-size:14px;color:#c3cfe6}
+.wrap{padding-block:56px}.head{display:flex;justify-content:space-between;align-items:end;gap:16px}h2{margin:0 0 4px;font-size:clamp(26px,3.4vw,36px);line-height:1.25;color:var(--navy)}.muted{color:var(--muted);font-size:14px}#total{white-space:nowrap;font-weight:700}
+.search{width:100%;height:52px;margin:22px 0 12px;padding:0 18px;border:1px solid #c5cad4;border-radius:8px;background:#fff;font-size:16px}.search::placeholder{color:#6b7488}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}.filter{height:44px;padding:0 17px;border:1px solid var(--line);background:#fff;border-radius:8px;font-size:14px}.filter:hover{border-color:var(--navy)}.filter.active{background:var(--navy);border-color:var(--navy);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;transition:border-color .2s,box-shadow .2s}.card:hover{border-color:#b9c3d6;box-shadow:0 14px 34px #071a3d1f}
+.photo{height:240px;padding:20px;display:grid;place-items:center}.photo img{width:100%;height:100%;min-height:0;object-fit:contain;transition:transform .3s}.card:hover .photo img{transform:scale(1.04)}.no-photo{color:var(--muted);text-align:center;font-size:13px}
+.info{flex:1;display:flex;flex-direction:column;padding:16px;border-top:1px solid var(--line)}
+.brandname{font:700 13px/1.3 var(--display);color:var(--blue)}.info h3{font-size:16px;line-height:1.45;margin:5px 0 3px}.meta{font-size:13px;color:var(--muted)}
+.flavors{font-size:13px;color:var(--muted);margin-top:8px}.brandname,.info h3,.meta,.flavors,.drawer select,.drawer option{unicode-bidi:plaintext;text-align:right}
+.price{margin-top:auto;padding-top:14px;font-weight:700;font-size:20px;color:var(--navy)}
+.add{margin-top:12px;height:46px;border:1px solid var(--navy);background:#fff;color:var(--navy);border-radius:8px;font-weight:700;font-size:15px}.add:hover{background:var(--navy);color:#fff}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:40px 0}
+.how{background:var(--soft)}.steps{list-style:none;margin:26px 0 22px;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}.steps li{border-top:3px solid var(--blue);padding-top:14px}.steps b{display:block;font-size:19px;color:var(--navy)}.steps span{color:var(--muted)}
+footer{background:var(--navy);color:#fff;padding:44px 0}.foot{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap}.foot p{margin:8px 0 0;font-size:14px;color:#c3cfe6}.foot .fb{font:italic 800 28px/1 var(--display)}.foot a{color:#fff;text-decoration:underline}
+.cart-panel{position:fixed;left:18px;bottom:18px;z-index:20;background:var(--navy);color:#fff;border-radius:10px;padding:13px 18px;font-size:14px;box-shadow:0 12px 35px #071a3d55;display:none}.cart-panel.show{display:block}
+.shade{position:fixed;inset:0;background:#071a3d99;z-index:30;display:none}.drawer{position:fixed;z-index:31;top:0;bottom:0;left:0;width:min(440px,100%);overflow:auto;background:#fff;padding:18px;display:none}.open .shade,.open .drawer{display:block}.open{overflow:hidden}
+.dhead{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:12px;font-size:19px;color:var(--navy)}
+.line{display:grid;grid-template-columns:72px 1fr;gap:14px;padding:16px 0;border-bottom:1px solid var(--line);font-size:14px}.line img{width:72px;height:82px;object-fit:contain}.lprice{color:var(--navy);font-weight:700;margin-top:4px}
+.qty{display:flex;align-items:center;gap:12px;margin-top:10px}.qty button{min-width:40px;height:40px;border:1px solid var(--line);background:#fff;border-radius:8px}.qty .rm{margin-inline-start:auto;padding:0 12px;color:#b3261e}
+.drawer select,.drawer input,.drawer textarea{width:100%;margin-top:6px;min-height:44px;background:#fff;border:1px solid #c5cad4;border-radius:8px;padding:9px 11px;font-size:16px}.drawer label{display:block;margin-top:12px;font-size:14px}
+#sum{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 0 4px;font-size:15px}#sum b{font-size:22px;white-space:nowrap;color:var(--navy)}
+.wa{display:block;text-align:center;margin-top:16px;background:#25d366;color:#04210f;padding:14px;border-radius:8px;font-weight:700}.err{color:#b3261e;font-size:14px;margin-top:10px}
+@media(max-width:1000px){nav{display:none}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.photo{height:170px;padding:12px}.info{padding:12px}.info h3{font-size:14px}.price{font-size:17px}.cats .box{grid-template-columns:repeat(2,minmax(0,1fr));padding:0}.cats a{padding:16px;border:0;border-bottom:1px solid #243860}.cats a:nth-child(odd){border-inline-end:1px solid #243860}.steps{grid-template-columns:1fr;gap:18px}.lineup .out{display:none}.lineup .tub{width:24%}.lineup .logo{width:46%}.ib.s span{display:none}.ib{padding:0 12px}.nav{gap:10px}.brand{font-size:21px;gap:8px}.brand img{width:38px;height:38px}.cats a{display:block}.cats span{display:block}.head{display:block}.wrap{padding-block:40px}.hero p{font-size:16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head>
+<body>
+<header><div class="box nav"><a class="brand" href="#" dir="ltr"><img src="assets/peptiva-icon.jpg" alt=""><span>PEPTIVA</span></a><nav><a href="#catalog" onclick="pick('all')">كل المنتجات</a><a href="#catalog" onclick="pick('whey')">واي بروتين</a><a href="#catalog" onclick="pick('creatine')">كرياتين</a><a href="#catalog" onclick="pick('health')">فيتامينات</a><a href="#about">إزاي تطلب</a></nav><div class="actions"><button class="ib s" aria-label="بحث" onclick="$('search').focus()"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><span>بحث</span></button><button class="ib cart" onclick="showCart()"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 11h10.2L20 7H6"/><circle cx="9" cy="19.5" r="1.3"/><circle cx="16" cy="19.5" r="1.3"/></svg>السلة <span class="count" id="count">0</span></button></div></div></header>
+<main><section class="hero"><div class="box"><h1 dir="ltr" lang="en">FUEL YOUR STRENGTH.<br>RAISE YOUR GAME.</h1><p>مكملات رياضية من ماركات عالمية ومصرية. اختار اللي يناسب هدفك واطلبه على واتساب.</p><a class="cta" href="#catalog">تصفح المنتجات</a><div class="lineup" id="lineup"><img class="logo" src="assets/peptiva-logo.jpg" alt="PEPTIVA"></div></div></section>
+<section class="cats" aria-label="الأقسام"><div class="box" id="cats"></div></section>
+<section class="box wrap" id="catalog"><div class="head"><div><h2>كل المنتجات</h2><div class="muted">الأسعار بالجنيه المصري وغير شاملة الشحن، والتوفر بيتأكد عند الطلب.</div></div><span class="muted" id="total"></span></div><input class="search" id="search" type="search" aria-label="بحث في المنتجات" placeholder="ابحث باسم المنتج أو الماركة أو النكهة" oninput="render()"><div class="filters"><button class="filter active" data-cat="all" onclick="setCat('all',this)">الكل</button><button class="filter" data-cat="whey" onclick="setCat('whey',this)">بروتين</button><button class="filter" data-cat="creatine" onclick="setCat('creatine',this)">كرياتين</button><button class="filter" data-cat="gainer" onclick="setCat('gainer',this)">جينر</button><button class="filter" data-cat="carbs" onclick="setCat('carbs',this)">كارب</button><button class="filter" data-cat="amino" onclick="setCat('amino',this)">أحماض أمينية</button><button class="filter" data-cat="pump" onclick="setCat('pump',this)">طاقة وبامب</button><button class="filter" data-cat="health" onclick="setCat('health',this)">فيتامينات وصحة</button><button class="filter" data-cat="snack" onclick="setCat('snack',this)">سناكس</button></div><div class="grid" id="products"></div></section>
+<section class="how" id="about"><div class="box wrap"><h2>إزاي تطلب</h2><ol class="steps"><li><b>اختار منتجاتك</b><span>ضيف اللي محتاجه للسلة وحدد الحجم والنكهة.</span></li><li><b>ابعت الطلب على واتساب</b><span>اكتب اسمك وعنوانك، والرسالة بتتكتب لوحدها.</span></li><li><b>أكّد معانا</b><span>بنأكد التوفر والسعر النهائي والشحن في المحادثة.</span></li></ol><div class="muted">الصور للتوضيح، وشكل العبوة ممكن يختلف حسب المتوفر.</div></div></section></main>
+<footer><div class="box foot"><div><div class="fb" dir="ltr">PEPTIVA</div><p dir="ltr" lang="en">Fuel your strength. Raise your game.</p></div><div><b>اطلب أو اسأل</b><p>واتساب: <a href="https://wa.me/201012373326" target="_blank" rel="noopener" dir="ltr">01012373326</a></p></div><div><b>الشحن والاسترجاع</b><p>اسألنا على التفاصيل في واتساب قبل ما تأكد الطلب.</p></div></div></footer><div class="cart-panel" id="cartPanel" role="status"></div>
+<div class="shade" onclick="closeCart()"></div>
+<aside class="drawer" role="dialog" aria-modal="true" aria-label="سلة الطلب"><div class="dhead"><b>سلة الطلب</b><button class="ib" id="closeBtn" onclick="closeCart()">إغلاق</button></div><div id="lines"></div><div id="sum"></div>
+<form id="order" onsubmit="event.preventDefault();$('waBtn').click()"><label>الاسم<input id="cName" required autocomplete="name"></label><label>رقم الموبايل<input id="cPhone" type="tel" required dir="ltr" autocomplete="tel"></label><label>المحافظة / المدينة<input id="cCity" required autocomplete="address-level2"></label><label>العنوان بالتفصيل<textarea id="cAddr" rows="2" required autocomplete="street-address"></textarea></label><label>ملاحظات (اختياري)<textarea id="cNote" rows="2"></textarea></label><a class="wa" id="waBtn" href="https://wa.me/201012373326" target="_blank" rel="noopener" onclick="sendOrder(event)">إرسال الطلب على واتساب</a><div class="err" id="orderErr" role="alert"></div><div class="muted" style="margin-top:10px;line-height:1.8">هيفتح واتساب والطلب مكتوب جاهز، ودوس إرسال. الإجمالي غير شامل الشحن، والتوفر والسعر النهائي بيتأكدوا معاك في المحادثة.</div></form></aside>
+<script>
+// رقم واتساب المتجر: كود الدولة ثم الرقم من غير + أو أصفار في الأول. مثال: 201xxxxxxxxx
+const WHATSAPP='201012373326';
+const products=[
+{cat:'whey',brand:'DYMATIZE',name:'ISO100 Hydrolyzed Whey Protein',size:'2.3kg • 5lb',price:5800,flavors:['Gourmet Chocolate','Cookies & Cream','Gourmet Vanilla','Strawberry','Fudge Brownie','Fruity Pebbles','Cocoa Pebbles','Birthday Cake Pebbles'],img:'assets/products/01.jpg'},
+{cat:'whey',brand:'OPTIMUM NUTRITION',name:'Gold Standard 100% Whey',size:'2.27kg • 74 servings',price:6000,flavors:['Double Rich Chocolate','Vanilla Ice Cream','Strawberry'],img:'assets/products/02.jpg'},
+{cat:'whey',brand:'MUSCLETECH',name:'Nitro-Tech Whey Protein',size:'1.8kg • 40 servings',price:3550,flavors:['Milk Chocolate','Vanilla Cream','Strawberry','Cookies & Cream'],img:'assets/products/03.jpg'},
+{cat:'whey',brand:'MUSCLETECH',name:'Nitro-Tech 100% Whey Gold',size:'2.33kg',price:4200,flavors:['Double Rich Chocolate','Banana Cream','Dulce de Leche'],img:'assets/products/04.jpg'},
+{cat:'whey',brand:'YAVA LABS',name:'Pure ISO Whey',size:'1kg • 33 servings',price:2900,flavors:['Vanilla Ice Cream','Strawberry','Chocolate'],img:'assets/products/05.jpg'},
+{cat:'whey',brand:'YAVA LABS',name:'Pure ISO Whey',size:'2kg • 66 servings',price:4550,flavors:['Vanilla','Strawberry Ice Cream','Cookies & Cream'],img:'assets/products/06.jpg'},
+{cat:'whey',brand:'YAVA LABS',name:'Elite Whey Protein',size:'1kg • 33 servings',price:2400,flavors:['Chocolate Ice Cream','Vanilla Ice Cream','Strawberry Ice Cream'],img:'assets/products/07.jpg'},
+{cat:'whey',brand:'YAVA LABS',name:'Elite Whey Protein',size:'2kg • 66 servings',price:4200,img:'assets/products/08.jpg'},
+{cat:'whey',brand:'YAVA LABS',name:'ISO Beef Protein',size:'2kg • 66 servings',price:4450,flavors:['Mango','Bubble Gum'],img:'assets/products/09.jpg'},
+{cat:'whey',brand:'NUTREX',name:'Research IsoFit Whey Protein',size:'2.3kg • 70 servings',price:5150,flavors:['Chocolate','Vanilla'],img:'assets/products/10.jpg'},
+{cat:'whey',brand:'NUTREX',name:'Research 100% Whey',size:'10lb • 128 servings',price:8200,flavors:['Chocolate'],img:'assets/products/11.jpg'},
+{cat:'whey',brand:'KEVIN LEVRONE',name:'Gold Whey',size:'2kg • 66 servings',price:3950,img:'assets/products/12.jpg'},
+{cat:'whey',brand:'KEVIN LEVRONE',name:'Gold ISO',size:'2kg • 60 servings',price:4200,img:'assets/products/13.jpg'},
+{cat:'whey',brand:'AZGARD',name:'Whey Protein',size:'1kg • 26 servings',price:1950,flavors:['Cappuccino','Banana','Mango','Strawberry'],img:'assets/products/14.jpg'},
+{cat:'whey',brand:'AZGARD',name:'Whey Protein',size:'2.27kg • 65 servings',price:4200,flavors:['Vanilla','Cappuccino','Cookies & Cream','Chocolate'],img:'assets/products/15.jpg'},
+{cat:'whey',brand:'AZGARD',name:'Iso Whey',size:'2.27kg • 70 servings',price:4650,flavors:['Banana Split','Chocolate Peanut Butter','Strawberry Yogurt'],img:'assets/products/16.jpg'},
+{cat:'whey',brand:'FARAH SECRETS',name:'ISO Protein',size:'2.3kg • 77 servings',price:4150,flavors:['Chocolate','Vanilla'],img:'assets/products/17.jpg'},
+{cat:'whey',brand:'FARAH SECRETS',name:'Whey Protein',size:'2.3kg • 72 servings',price:3700,img:'assets/products/18.jpg'},
+{cat:'whey',brand:'MARVELOUS NUTRITION',name:'Lean A.F Whey Isolate',size:'2kg • 80 servings',price:4450,flavors:['White Chocolate Raspberry','Cookies'],img:'assets/products/19.jpg'},
+{cat:'whey',brand:'MARVELOUS NUTRITION',name:'Hydro Whey',size:'2kg • 67 servings',price:4550,flavors:['Chocolate Fudge','Cookies & Cream'],img:'assets/products/20.jpg'},
+{cat:'whey',brand:'LEGEND LABS',name:'LLS Wakanda Whey',size:'30 servings',price:1350,flavors:['Chocolate Hazelnut','Vanilla Peanut Butter'],img:'assets/products/21.jpg'},
+{cat:'whey',brand:'SKELETON',name:'GRAP N’ GO Whey',size:'245g • 7 servings',price:530,img:'assets/products/22.jpg'},
+{cat:'whey',brand:'NOVOGEN',name:'ISO Whey',size:'1kg / 2kg',price:{'1kg':2000,'2kg':3700},flavors:['Vanilla','Chocolate','Strawberry'],img:'assets/products/23.jpg'},
+{cat:'whey',brand:'MM',name:'Clear Beef Protein Isolate',size:'الحجم قيد التأكيد',price:2000,flavors:['Blueberry','Tropical Pina Colada','Orange Rush'],img:'assets/products/24.jpg'},
+{cat:'creatine',brand:'DY NUTRITION (DORIAN YATES)',name:'Creatine Monohydrate',size:'300g • 60 servings',price:1050,flavors:['Unflavoured'],img:'assets/products/25.jpg'},
+{cat:'creatine',brand:'ULTIMATE NUTRITION',name:'Creatine Monohydrate',size:'1kg',price:0,img:'assets/products/26.jpg'},
+{cat:'creatine',brand:'ULTIMATE NUTRITION',name:'Creatine Monohydrate',size:'300g • 60 servings',price:630,img:'assets/products/27.jpg'},
+{cat:'creatine',brand:'MUSCLETECH',name:'Platinum 100% Creatine',size:'400g • 80 servings',price:1900,flavors:['Unflavoured'],img:'assets/products/28.jpg'},
+{cat:'creatine',brand:'YAVA LABS',name:'Creatine + Taurine',size:'300g',price:1050,img:'assets/products/29.jpg'},
+{cat:'creatine',brand:'ZOOMAD LABS',name:'Creatine One Raw',size:'300g • 100 servings',price:1050,img:'assets/products/30.jpg'},
+{cat:'creatine',brand:'QUAMTRAX',name:'Pure Creatine',size:'300g • 100 servings',price:950,flavors:['Unflavoured'],img:'assets/products/31.jpg'},
+{cat:'creatine',brand:'LEGEND LABS',name:'Creatine Monohydrate',size:'500g • 167 servings',price:840,img:'assets/products/32.jpg'},
+{cat:'creatine',brand:'LEGEND LABS',name:'Creatine',size:'80 servings',price:530,flavors:['Unflavoured'],img:'assets/products/33.jpg'},
+{cat:'creatine',brand:'KEVIN LEVRONE',name:'Gold Creatine',size:'300g • 60 servings',price:1050,img:'assets/products/34.jpg'},
+{cat:'creatine',brand:'FARAH SECRETS',name:'Creatine',size:'300g • 60 servings',price:840,img:'assets/products/35.jpg'},
+{cat:'creatine',brand:'BIGMAN',name:'Creatine Monohydrate',size:'90g • 30 servings',price:210,img:'assets/products/36.jpg'},
+{cat:'creatine',brand:'AHMED ALI NUTRITION',name:'Creatine HCL',size:'120g',price:530,flavors:['Fruit Punch'],img:'assets/products/37.jpg'},
+{cat:'creatine',brand:'AHMED ALI NUTRITION',name:'Pure Creatine Monohydrate',size:'30 / 60 servings',price:{'30 servings':370,'60 servings':530},img:'assets/products/38.jpg'},
+{cat:'creatine',brand:'AZGARD',name:'Creatine Nano',size:'300g • 60 servings',price:840,img:'assets/products/39.jpg'},
+{cat:'creatine',brand:'VERTEX',name:'Creatine',size:'300g • 60 servings',price:690,img:'assets/products/40.jpg'},
+{cat:'creatine',brand:'SKELETON',name:'Creatine Monohydrate',size:'495g • 165 servings',price:530,img:'assets/products/41.jpg'},
+{cat:'creatine',brand:'SKELETON',name:'MAD FUELGEN V2',size:'660g • 20 servings',price:530,img:'assets/products/42.jpg'},
+{cat:'creatine',brand:'NUTRIVERSUM',name:'Basic Creatine',size:'500g',price:1600,img:'assets/products/43.jpg'},
+{cat:'creatine',brand:'STRONG MUSCLE',name:'Crea Power Creatine',size:'400g • 80 servings',price:1050,img:'assets/products/44.jpg'},
+{cat:'creatine',brand:'MARVELOUS NUTRITION',name:'Creatine',size:'300g • 60 servings',price:840,img:'assets/products/45.jpg'},
+{cat:'creatine',brand:'NUTREX',name:'Research Creatine Drive',size:'300g • 60 servings',price:950,flavors:['Unflavoured'],img:'assets/products/46.jpg'},
+{cat:'creatine',brand:'MM',name:'CREA-MM Creatine Monohydrate (Creapure)',size:'40 / 60 servings',price:{'40 servings':760,'60 servings':1000},img:'assets/products/47.jpg'},
+{cat:'gainer',brand:'AZGARD',name:'Hulk Mass Extreme',size:'8kg • 54 servings',price:5250,flavors:['Cappuccino','Chocolate','Cookies & Cream'],img:'assets/products/48.jpg'},
+{cat:'gainer',brand:'FARAH SECRETS',name:'Mass Gainer',size:'5kg • 26 servings',price:2650,flavors:['Chocolate'],img:'assets/products/49.jpg'},
+{cat:'gainer',brand:'NUTRIVERSUM',name:'Gainer Pro',size:'5kg • 71 servings',price:2950,flavors:['Chocolate','Vanilla','Strawberry'],img:'assets/products/50.jpg'},
+{cat:'gainer',brand:'OPTIMUM NUTRABOLICS',name:'Super Muscle Mass',size:'6.8kg • 30 servings',price:1450,img:'assets/products/51.jpg'},
+{cat:'carbs',brand:'AHMED ALI NUTRITION',name:'Carbo Fuel',size:'2kg',price:630,flavors:['Strawberry','Pineapple'],img:'assets/products/52.jpg'},
+{cat:'carbs',brand:'LEGEND LABS',name:'LLS Carb',size:'1.8kg • 36 servings',price:420,flavors:['Watermelon','Cotton Candy'],img:'assets/products/53.jpg'},
+{cat:'carbs',brand:'VERTEX',name:'Nutrition Carb',size:'1.5kg • 45 servings',price:420,img:'assets/products/54.jpg'},
+{cat:'carbs',brand:'NOVOGEN',name:'Carb',size:'1kg / 2kg',price:{'1kg':530,'2kg':630},flavors:['Watermelon','Mango'],img:'assets/products/55.jpg'},
+{cat:'carbs',brand:'LIONS NUTRITION',name:'Cream of Rice',size:'500g',price:210,img:'assets/products/56.jpg'},
+{cat:'amino',brand:'YAVA LABS',name:'EAA Complex',size:'300g',price:1350,flavors:['Raspberry','Lemon','Orange'],img:'assets/products/57.jpg'},
+{cat:'amino',brand:'MARVELOUS NUTRITION',name:'Maze Amino Acid Formula',size:'400g • 25 servings',price:1300,img:'assets/products/58.jpg'},
+{cat:'amino',brand:'MARVELOUS NUTRITION',name:'Glutamine',size:'300g • 60 servings',price:1050,img:'assets/products/59.jpg'},
+{cat:'amino',brand:'KEVIN LEVRONE',name:'Gold Glutamine',size:'300g',price:1050,img:'assets/products/60.jpg'},
+{cat:'amino',brand:'NUTRIVERSUM',name:'Amino Tablets',size:'350 tablets',price:1600,img:'assets/products/61.jpg'},
+{cat:'amino',brand:'AHMED ALI NUTRITION',name:'Beef Aminos',size:'300 tablets',price:790,img:'assets/products/62.jpg'},
+{cat:'pump',brand:'FARAH SECRETS',name:'Citrulline',size:'300g • 100 servings',price:1200,img:'assets/products/63.jpg'},
+{cat:'pump',brand:'FARAH SECRETS',name:'Arginine AKG',size:'300g • 100 servings',price:840,img:'assets/products/64.jpg'},
+{cat:'pump',brand:'KAGED',name:'Citrulline',size:'200g • 100 servings',price:840,img:'assets/products/65.jpg'},
+{cat:'pump',brand:'AHMED ALI NUTRITION',name:'Pure Citrulline',size:'90g',price:420,img:'assets/products/66.jpg'},
+{cat:'pump',brand:'AHMED ALI NUTRITION',name:'Pure Beta-Alanine',size:'96g',price:420,img:'assets/products/67.jpg'},
+{cat:'pump',brand:'STRONG MUSCLE',name:'L-Citrulline DL-Malate',size:'150g • 30 servings',price:370,flavors:['Watermelon'],img:'assets/products/68.jpg'},
+{cat:'pump',brand:'NUTREX',name:'Research L-Arginine',size:'120 capsules',price:1050,img:'assets/products/69.jpg'},
+{cat:'pump',brand:'DY NUTRITION (DORIAN YATES)',name:'Blood and Guts Pre-Workout',size:'380g',price:1750,flavors:['Cola','Blueberry','Mango','Pear-Kiwi','Strawberry','Watermelon'],img:'assets/products/70.jpg'},
+{cat:'pump',brand:'REDCON1',name:'Total War Pre-Workout',size:'30 servings',price:1750,flavors:['Rainbow Candy','Watermelon','Toxic Twist','Baja Bomb'],img:'assets/products/71.jpg'},
+{cat:'pump',brand:'YAVA LABS',name:'PRE Pre-Workout',size:'الحجم قيد التأكيد',price:1450,img:'assets/products/72.jpg'},
+{cat:'pump',brand:'MM',name:'Evolution Pre-Workout',size:'15 / 30 servings',price:{'15 servings':860,'30 servings':1550},img:'assets/products/73.jpg'},
+{cat:'health',brand:'YAVA LABS',name:'Omega-3',size:'90 capsules',price:840,img:'assets/products/74.jpg'},
+{cat:'health',brand:'YAVA LABS',name:'Multivitamin',size:'60 capsules',price:840,img:'assets/products/75.jpg'},
+{cat:'health',brand:'YAVA LABS',name:'Joint Formula',size:'90 capsules',price:950,img:'assets/products/76.jpg'},
+{cat:'health',brand:'MARVELOUS NUTRITION',name:'Multivitamin',size:'60 servings',price:740,img:'assets/products/77.jpg'},
+{cat:'health',brand:'APPLIED NUTRITION',name:'Multivitamin',size:'الحجم قيد التأكيد',price:1400,img:'assets/products/78.jpg'},
+{cat:'health',brand:'SKELETON',name:'Magnesium Glycinate',size:'60 tablets',price:580,img:'assets/products/79.jpg'},
+{cat:'health',brand:'NUTRIVERSUM',name:'FLOW L-Carnitine Liquid 2500mg',size:'500ml',price:1450,flavors:['Orange','Pineapple'],img:'assets/products/80.jpg'},
+{cat:'snack',brand:'MM',name:'Protein Cookie Dough',size:'الحجم قيد التأكيد',price:2550,flavors:['Chocolate','Cookies & Cream','Chocolate Caramel','Strawberry Cheesecake Velvet','Pistachio Cream','Vanilla Peanut Butter'],img:'assets/products/81.jpg'},
+{cat:'snack',brand:'MM',name:'Molten Cake Protein',size:'الحجم قيد التأكيد',price:1950,flavors:['Chocolate','Cookies & Cream'],img:'assets/products/82.jpg'}
+];const labels={whey:'PROTEIN',creatine:'CREATINE',gainer:'MASS GAINER',carbs:'CARBS',amino:'AMINO ACIDS',pump:'PRE-WORKOUT & PUMP',health:'VITAMINS & HEALTH',snack:'PROTEIN SNACKS'};let category='all',cart=[];
+function pick(c){setCat(c,document.querySelector('.filter[data-cat="'+c+'"]'))}
+const egp=n=>n.toLocaleString('en-US')+' ج.م';
+function priceLabel(p){if(!p.price)return 'السعر عند التواصل';return typeof p.price==='object'?'من '+egp(Math.min(...Object.values(p.price))):egp(p.price)}
+function noPhoto(i){i.parentElement.innerHTML='<div class="no-photo">صورة العبوة قيد المطابقة</div>'}
+function setCat(c,b){category=c;document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));b.classList.add('active');render()}
+function render(){let q=document.getElementById('search').value.trim().toLowerCase();let list=products.filter(p=>(category==='all'||p.cat===category)&&(!q||(p.brand+' '+p.name+' '+p.size+' '+(p.flavors||[]).join(' ')+' '+labels[p.cat]).toLowerCase().includes(q)));document.getElementById('total').textContent=list.length+' منتج';document.getElementById('products').innerHTML=list.map((p)=>{let idx=products.indexOf(p);return `<article class="card"><div class="photo">${p.img?`<img src="${p.img}" alt="${p.brand} ${p.name}" loading="lazy" onerror="noPhoto(this)">`:`<div class="no-photo">صورة العبوة الأصلية<br>قيد المطابقة</div>`}</div><div class="info"><div class="brandname">${p.brand}</div><h3>${p.name}</h3><div class="meta">${p.size}</div>${flavorLine(p)}<div class="price">${priceLabel(p)}</div><button class="add" onclick="add(${idx})">أضف للسلة</button></div></article>`}).join('')||'<div class="empty">لا توجد نتائج مطابقة لبحثك.</div>'}
+const $=id=>document.getElementById(id);
+function sizes(p){const a=p.size.split(' / ');if(a.length<2)return [];const unit=a[a.length-1].replace(/^\d+\s*/,'');return a.map(x=>/^\d+$/.test(x)?x+' '+unit:x)}
+function sizePrice(p,s){return typeof p.price==='object'&&p.price?p.price[s]:p.price}
+const keyOf=p=>[p.brand,p.name,p.size].join('|');
+function save(){try{localStorage.setItem('peptiva-cart',JSON.stringify(cart))}catch(e){}}
+try{cart=JSON.parse(localStorage.getItem('peptiva-cart')||'[]').filter(l=>products.some(p=>keyOf(p)===l.k)&&l.q>0)}catch(e){cart=[]}
+function updateCount(){$('count').textContent=cart.reduce((s,l)=>s+l.q,0)}
+let toastTimer;
+function add(i){const p=products[i],k=keyOf(p),l=cart.find(x=>x.k===k&&!x.f&&!x.s);if(l)l.q++;else cart.push({k,q:1,f:'',s:''});save();updateCount();$('cartPanel').textContent='تمت إضافة '+p.name+' للسلة';$('cartPanel').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('cartPanel').classList.remove('show'),2200)}
+function pickList(i,field,label,opts,val){return `<select aria-label="${label}" onchange="cart[${i}].${field}=this.value;save();drawCart()"><option value="">${label}</option>${opts.map(o=>`<option${o===val?' selected':''}>${o}</option>`).join('')}</select>`}
+function linePrice(l,p){const u=sizePrice(p,l.s);if(u)return l.q>1?`${egp(u)} × ${l.q} = ${egp(u*l.q)}`:egp(u);return priceLabel(p)}
+function totals(){let sum=0,open=0;cart.forEach(l=>{const u=sizePrice(products.find(x=>keyOf(x)===l.k),l.s);if(u)sum+=u*l.q;else open++});return {sum,open}}
+function drawCart(){$('lines').innerHTML=cart.map((l,i)=>{const p=products.find(x=>keyOf(x)===l.k),s=sizes(p);return `<div class="line"><img src="${p.img}" alt=""><div><div class="brandname">${p.brand}</div><b>${p.name}</b><div class="meta">${p.size}</div><div class="lprice">${linePrice(l,p)}</div>${s.length?pickList(i,'s','اختار الحجم',s,l.s):''}${p.flavors&&p.flavors.length>1?pickList(i,'f','اختار النكهة',p.flavors,l.f):''}<div class="qty"><button type="button" aria-label="زيادة الكمية" onclick="qty(${i},1)">+</button><b>${l.q}</b><button type="button" aria-label="تقليل الكمية" onclick="qty(${i},-1)">−</button><button type="button" class="rm" onclick="qty(${i},-${l.q})">حذف</button></div></div></div>`}).join('')||'<div class="empty">السلة فاضية. اختار منتجاتك الأول.</div>';const t=totals();$('sum').innerHTML=cart.length?`<span>الإجمالي${t.open?' (من غير المنتجات اللي سعرها لسه ما اتحددش)':''}</span><b>${egp(t.sum)}</b>`:'';$('order').style.display=cart.length?'':'none'}
+function qty(i,d){cart[i].q+=d;if(cart[i].q<1)cart.splice(i,1);save();updateCount();drawCart()}
+function showCart(){$('orderErr').textContent='';drawCart();document.body.classList.add('open');$('closeBtn').focus()}
+function closeCart(){document.body.classList.remove('open')}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeCart()});
+function orderText(){const v=id=>$(id).value.trim();const items=cart.map((l,i)=>{const p=products.find(x=>keyOf(x)===l.k),s=sizes(p);const f=l.f||(p.flavors&&p.flavors.length===1?p.flavors[0]:'');return `${i+1}) ${p.brand} - ${p.name}\n   الحجم: ${s.length?l.s:p.size}${f?`\n   النكهة: ${f}`:''}\n   الكمية: ${l.q}\n   السعر: ${sizePrice(p,l.s)?egp(sizePrice(p,l.s)*l.q):'يتحدد في المحادثة'}`});const t=totals();return `طلب جديد من موقع PEPTIVA\n\n${items.join('\n')}\n\nإجمالي المنتجات: ${egp(t.sum)}${t.open?' + منتجات سعرها يتحدد':''} (غير شامل الشحن)\n\nالاسم: ${v('cName')}\nالموبايل: ${v('cPhone')}\nالمدينة: ${v('cCity')}\nالعنوان: ${v('cAddr')}${v('cNote')?`\nملاحظات: ${v('cNote')}`:''}`}
+function sendOrder(e){if(!$('order').reportValidity()){e.preventDefault();return}const bad=cart.map(l=>[l,products.find(x=>keyOf(x)===l.k)]).find(([l,p])=>(sizes(p).length&&!l.s)||(p.flavors&&p.flavors.length>1&&!l.f));if(bad){e.preventDefault();$('orderErr').textContent='اختار الحجم والنكهة لمنتج '+bad[1].name+' الأول.';return}if(!/^\d{10,15}$/.test(WHATSAPP)){e.preventDefault();$('orderErr').textContent='رقم واتساب المتجر لسه ما اتضافش، فالطلب ما اتبعتش.';return}$('orderErr').textContent='';$('waBtn').href='https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(orderText())}
+function flavorLine(p){const f=p.flavors||[];if(!f.length)return '';return `<div class="flavors" title="${f.join(', ')}">${f.slice(0,2).join(', ')}${f.length>2?` +${f.length-2}`:''}</div>`}
+// المنتجات اللي حوالين اللوجو في أول الصفحة (الماركة واسم المنتج)
+const LINEUP=[['NUTREX','Research IsoFit Whey Protein'],['DYMATIZE','ISO100 Hydrolyzed Whey Protein'],['OPTIMUM NUTRITION','Gold Standard 100% Whey'],['MUSCLETECH','Nitro-Tech Whey Protein']].map(([b,n])=>products.find(p=>p.brand===b&&p.name===n));
+const tub=(p,c)=>p?`<img class="tub ${c}" src="${p.img}" alt="${p.brand} ${p.name}">`:'';
+$('lineup').insertAdjacentHTML('afterbegin',tub(LINEUP[0],'out')+tub(LINEUP[1],'in'));
+$('lineup').insertAdjacentHTML('beforeend',tub(LINEUP[2],'in')+tub(LINEUP[3],'out'));
+$('cats').innerHTML=[['whey','بروتين'],['creatine','كرياتين'],['pump','طاقة وبامب'],['health','فيتامينات وصحة']].map(([c,t])=>`<a href="#catalog" onclick="pick('${c}')">${t} <span>${products.filter(p=>p.cat===c).length} منتج</span></a>`).join('');
+updateCount();render();
+</script></body></html>
