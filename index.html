@@ -52,7 +52,7 @@ footer{background:var(--navy);color:#fff;padding:44px 0}.foot{display:flex;justi
 #sum{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 0 4px;font-size:15px}#sum b{font-size:22px;white-space:nowrap;color:var(--navy)}
 .wa{display:block;text-align:center;margin-top:16px;background:#25d366;color:#04210f;padding:14px;border-radius:8px;font-weight:700}.err{color:#b3261e;font-size:14px;margin-top:10px}
 .photo,.info h3{cursor:pointer}.photo{position:relative}.badge{position:absolute;top:10px;right:10px;background:#c8102e;color:#fff;font:800 13px/1 var(--display);padding:6px 9px;border-radius:6px;z-index:1}
-.was{color:var(--muted);font-weight:400;font-size:.72em;margin-inline-end:6px;white-space:nowrap;display:inline-block}.now{color:#c8102e;white-space:nowrap;display:inline-block}.promo{display:inline-block;margin-top:14px;background:#c8102e;color:#fff;font-weight:700;padding:8px 14px;border-radius:8px;font-size:15px}.more{background:none;border:0;padding:6px 0 0;color:var(--blue);font-size:13px;text-decoration:underline;align-self:flex-start;cursor:pointer}
+.was{color:var(--muted);font-weight:400;font-size:.72em;margin-inline-end:6px;white-space:nowrap;display:inline-block}.now{color:#c8102e;white-space:nowrap;display:inline-block}.promo{display:inline-block;margin-top:14px;background:#c8102e;color:#fff;font-weight:700;padding:8px 14px;border-radius:8px;font-size:15px}.promo[hidden],.promo[hidden]+br{display:none}.more{background:none;border:0;padding:6px 0 0;color:var(--blue);font-size:13px;text-decoration:underline;align-self:flex-start;cursor:pointer}
 .pshade{position:fixed;inset:0;background:#071a3d99;z-index:40;display:none}.pmodal{position:fixed;z-index:41;inset:4vh 50% auto auto;transform:translateX(50%);width:min(980px,94vw);max-height:92vh;overflow:auto;background:#fff;border-radius:14px;display:none;box-shadow:0 30px 80px #071a3d66}.pv .pshade,.pv .pmodal{display:block}.pv{overflow:hidden}
 .pgrid{display:grid;grid-template-columns:1fr 1fr}.pimg{background:#f5f7fb;display:grid;place-items:center;padding:30px;min-height:420px;position:sticky;top:0;align-self:start}.pimg img{width:100%;max-height:460px;object-fit:contain;cursor:zoom-in;transition:transform .3s}.pimg img.z{transform:scale(1.6);cursor:zoom-out}
 .pbody{padding:26px 28px 30px}.pclose{position:sticky;top:0;float:left;margin:12px;z-index:2;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:22px;line-height:1;cursor:pointer}
@@ -83,27 +83,27 @@ footer{background:var(--navy);color:#fff;padding:44px 0}.foot{display:flex;justi
 const WHATSAPP='201012373326';
 const products=[
 {cat:'whey',brand:'DYMATIZE',name:'ISO100 Hydrolyzed Whey Protein',size:'2.3kg • 5lb',price:6100,flavors:['Gourmet Chocolate','Cookies & Cream','Gourmet Vanilla','Strawberry','Fudge Brownie','Fruity Pebbles','Cocoa Pebbles','Birthday Cake Pebbles'],img:'assets/products/01.jpg'},
-{cat:'whey',brand:'OPTIMUM NUTRITION',name:'Gold Standard 100% Whey',size:'2.27kg • 74 servings',price:6300,flavors:['Double Rich Chocolate','Vanilla Ice Cream','Strawberry'],img:'assets/products/02.jpg'},
-{cat:'whey',brand:'MUSCLETECH',name:'Nitro-Tech Whey Protein',size:'1.8kg • 40 servings',price:3750,flavors:['Milk Chocolate','Vanilla Cream','Strawberry','Cookies & Cream'],img:'assets/products/03.jpg'},
-{cat:'whey',brand:'MUSCLETECH',name:'Nitro-Tech 100% Whey Gold',size:'2.33kg',price:4450,flavors:['Double Rich Chocolate','Banana Cream','Dulce de Leche'],img:'assets/products/04.jpg'},
+{cat:'whey',brand:'OPTIMUM NUTRITION',name:'Gold Standard 100% Whey',size:'2.27kg • 74 servings',price:6300,mkt:6500,flavors:['Double Rich Chocolate','Vanilla Ice Cream','Strawberry'],img:'assets/products/02.jpg'},
+{cat:'whey',brand:'MUSCLETECH',name:'Nitro-Tech Whey Protein',size:'1.8kg • 40 servings',price:3750,mkt:3900,flavors:['Milk Chocolate','Vanilla Cream','Strawberry','Cookies & Cream'],img:'assets/products/03.jpg'},
+{cat:'whey',brand:'MUSCLETECH',name:'Nitro-Tech 100% Whey Gold',size:'2.33kg',price:4450,mkt:5500,flavors:['Double Rich Chocolate','Banana Cream','Dulce de Leche'],img:'assets/products/04.jpg'},
 {cat:'whey',brand:'YAVA LABS',name:'Pure ISO Whey',size:'1kg • 33 servings',price:3050,flavors:['Vanilla Ice Cream','Strawberry','Chocolate'],img:'assets/products/05.jpg'},
-{cat:'whey',brand:'YAVA LABS',name:'Pure ISO Whey',size:'2kg • 66 servings',price:4800,flavors:['Vanilla','Strawberry Ice Cream','Cookies & Cream'],img:'assets/products/06.jpg'},
+{cat:'whey',brand:'YAVA LABS',name:'Pure ISO Whey',size:'2kg • 66 servings',price:4800,mkt:5200,flavors:['Vanilla','Strawberry Ice Cream','Cookies & Cream'],img:'assets/products/06.jpg'},
 {cat:'whey',brand:'YAVA LABS',name:'Elite Whey Protein',size:'1kg • 33 servings',price:2550,flavors:['Chocolate Ice Cream','Vanilla Ice Cream','Strawberry Ice Cream'],img:'assets/products/07.jpg'},
 {cat:'whey',brand:'YAVA LABS',name:'Elite Whey Protein',size:'2kg • 66 servings',price:4450,img:'assets/products/08.jpg'},
 {cat:'whey',brand:'YAVA LABS',name:'ISO Beef Protein',size:'2kg • 66 servings',price:4700,flavors:['Mango','Bubble Gum'],img:'assets/products/09.jpg'},
-{cat:'whey',brand:'NUTREX',name:'Research IsoFit Whey Protein',size:'2.3kg • 70 servings',price:5450,flavors:['Chocolate','Vanilla'],img:'assets/products/10.jpg'},
-{cat:'whey',brand:'NUTREX',name:'Research 100% Whey',size:'10lb • 128 servings',price:8650,flavors:['Chocolate'],img:'assets/products/11.jpg'},
-{cat:'whey',brand:'KEVIN LEVRONE',name:'Gold Whey',size:'2kg • 66 servings',price:4150,img:'assets/products/12.jpg'},
+{cat:'whey',brand:'NUTREX',name:'Research IsoFit Whey Protein',size:'2.3kg • 70 servings',price:5450,mkt:6850,flavors:['Chocolate','Vanilla'],img:'assets/products/10.jpg'},
+{cat:'whey',brand:'NUTREX',name:'Research 100% Whey',size:'10lb • 128 servings',price:8650,mkt:10000,flavors:['Chocolate'],img:'assets/products/11.jpg'},
+{cat:'whey',brand:'KEVIN LEVRONE',name:'Gold Whey',size:'2kg • 66 servings',price:4150,mkt:4300,img:'assets/products/12.jpg'},
 {cat:'whey',brand:'KEVIN LEVRONE',name:'Gold ISO',size:'2kg • 60 servings',price:4450,img:'assets/products/13.jpg'},
 {cat:'whey',brand:'AZGARD',name:'Whey Protein',size:'1kg • 26 servings',price:2050,flavors:['Cappuccino','Banana','Mango','Strawberry'],img:'assets/products/14.jpg'},
 {cat:'whey',brand:'AZGARD',name:'Whey Protein',size:'2.27kg • 65 servings',price:4450,flavors:['Vanilla','Cappuccino','Cookies & Cream','Chocolate'],img:'assets/products/15.jpg'},
 {cat:'whey',brand:'AZGARD',name:'Iso Whey',size:'2.27kg • 70 servings',price:4900,flavors:['Banana Split','Chocolate Peanut Butter','Strawberry Yogurt'],img:'assets/products/16.jpg'},
-{cat:'whey',brand:'FARAH SECRETS',name:'ISO Protein',size:'2.3kg • 77 servings',price:4400,flavors:['Chocolate','Vanilla'],img:'assets/products/17.jpg'},
+{cat:'whey',brand:'FARAH SECRETS',name:'ISO Protein',size:'2.3kg • 77 servings',price:4400,mkt:5000,flavors:['Chocolate','Vanilla'],img:'assets/products/17.jpg'},
 {cat:'whey',brand:'FARAH SECRETS',name:'Whey Protein',size:'2.3kg • 72 servings',price:3900,img:'assets/products/18.jpg'},
 {cat:'whey',brand:'MARVELOUS NUTRITION',name:'Lean A.F Whey Isolate',size:'2kg • 80 servings',price:4700,flavors:['White Chocolate Raspberry','Cookies'],img:'assets/products/19.jpg'},
 {cat:'whey',brand:'MARVELOUS NUTRITION',name:'Hydro Whey',size:'2kg • 67 servings',price:4800,flavors:['Chocolate Fudge','Cookies & Cream'],img:'assets/products/20.jpg'},
-{cat:'whey',brand:'LEGEND LABS',name:'LLS Wakanda Whey',size:'30 servings',price:1450,flavors:['Chocolate Hazelnut','Vanilla Peanut Butter'],img:'assets/products/21.jpg'},
-{cat:'whey',brand:'SKELETON',name:'GRAP N’ GO Whey',size:'245g • 7 servings',price:560,img:'assets/products/22.jpg'},
+{cat:'whey',brand:'LEGEND LABS',name:'LLS Wakanda Whey',size:'30 servings',price:1450,mkt:1700,flavors:['Chocolate Hazelnut','Vanilla Peanut Butter'],img:'assets/products/21.jpg'},
+{cat:'whey',brand:'SKELETON',name:'GRAP N’ GO Whey',size:'245g • 7 servings',price:560,mkt:600,img:'assets/products/22.jpg'},
 {cat:'whey',brand:'NOVOGEN',name:'ISO Whey',size:'1kg / 2kg',price:{'1kg':2100,'2kg':3900},flavors:['Vanilla','Chocolate','Strawberry'],img:'assets/products/23.jpg'},
 {cat:'whey',brand:'MM',name:'Clear Beef Protein Isolate',size:'الحجم قيد التأكيد',price:2100,flavors:['Blueberry','Tropical Pina Colada','Orange Rush'],img:'assets/products/24.jpg'},
 {cat:'creatine',brand:'DY NUTRITION (DORIAN YATES)',name:'Creatine Monohydrate',size:'300g • 60 servings',price:1150,flavors:['Unflavoured'],img:'assets/products/25.jpg'},
@@ -116,71 +116,74 @@ const products=[
 {cat:'creatine',brand:'LEGEND LABS',name:'Creatine Monohydrate',size:'500g • 167 servings',price:890,img:'assets/products/32.jpg'},
 {cat:'creatine',brand:'LEGEND LABS',name:'Creatine',size:'80 servings',price:560,flavors:['Unflavoured'],img:'assets/products/33.jpg'},
 {cat:'creatine',brand:'KEVIN LEVRONE',name:'Gold Creatine',size:'300g • 60 servings',price:1150,img:'assets/products/34.jpg'},
-{cat:'creatine',brand:'FARAH SECRETS',name:'Creatine',size:'300g • 60 servings',price:890,img:'assets/products/35.jpg'},
-{cat:'creatine',brand:'BIGMAN',name:'Creatine Monohydrate',size:'90g • 30 servings',price:230,img:'assets/products/36.jpg'},
+{cat:'creatine',brand:'FARAH SECRETS',name:'Creatine',size:'300g • 60 servings',price:890,mkt:950,img:'assets/products/35.jpg'},
+{cat:'creatine',brand:'BIGMAN',name:'Creatine Monohydrate',size:'90g • 30 servings',price:230,mkt:350,img:'assets/products/36.jpg'},
 {cat:'creatine',brand:'AHMED ALI NUTRITION',name:'Creatine HCL',size:'120g',price:560,flavors:['Fruit Punch'],img:'assets/products/37.jpg'},
 {cat:'creatine',brand:'AHMED ALI NUTRITION',name:'Pure Creatine Monohydrate',size:'30 / 60 servings',price:{'30 servings':390,'60 servings':560},img:'assets/products/38.jpg'},
-{cat:'creatine',brand:'AZGARD',name:'Creatine Nano',size:'300g • 60 servings',price:890,img:'assets/products/39.jpg'},
+{cat:'creatine',brand:'AZGARD',name:'Creatine Nano',size:'300g • 60 servings',price:890,mkt:1150,img:'assets/products/39.jpg'},
 {cat:'creatine',brand:'VERTEX',name:'Creatine',size:'300g • 60 servings',price:730,img:'assets/products/40.jpg'},
-{cat:'creatine',brand:'SKELETON',name:'Creatine Monohydrate',size:'495g • 165 servings',price:560,img:'assets/products/41.jpg'},
-{cat:'creatine',brand:'SKELETON',name:'MAD FUELGEN V2',size:'660g • 20 servings',price:560,img:'assets/products/42.jpg'},
+{cat:'creatine',brand:'SKELETON',name:'Creatine Monohydrate',size:'495g • 165 servings',price:560,mkt:950,img:'assets/products/41.jpg'},
+{cat:'creatine',brand:'SKELETON',name:'MAD FUELGEN V2',size:'660g • 20 servings',price:560,mkt:800,img:'assets/products/42.jpg'},
 {cat:'creatine',brand:'NUTRIVERSUM',name:'Basic Creatine',size:'500g',price:1700,img:'assets/products/43.jpg'},
-{cat:'creatine',brand:'STRONG MUSCLE',name:'Crea Power Creatine',size:'400g • 80 servings',price:1150,img:'assets/products/44.jpg'},
+{cat:'creatine',brand:'STRONG MUSCLE',name:'Crea Power Creatine',size:'400g • 80 servings',price:1150,mkt:1200,img:'assets/products/44.jpg'},
 {cat:'creatine',brand:'MARVELOUS NUTRITION',name:'Creatine',size:'300g • 60 servings',price:890,img:'assets/products/45.jpg'},
 {cat:'creatine',brand:'NUTREX',name:'Research Creatine Drive',size:'300g • 60 servings',price:1000,flavors:['Unflavoured'],img:'assets/products/46.jpg'},
 {cat:'creatine',brand:'MM',name:'CREA-MM Creatine Monohydrate (Creapure)',size:'40 / 60 servings',price:{'40 servings':800,'60 servings':1050},img:'assets/products/47.jpg'},
 {cat:'gainer',brand:'AZGARD',name:'Hulk Mass Extreme',size:'8kg • 54 servings',price:5550,flavors:['Cappuccino','Chocolate','Cookies & Cream'],img:'assets/products/48.jpg'},
 {cat:'gainer',brand:'FARAH SECRETS',name:'Mass Gainer',size:'5kg • 26 servings',price:2800,flavors:['Chocolate'],img:'assets/products/49.jpg'},
-{cat:'gainer',brand:'NUTRIVERSUM',name:'Gainer Pro',size:'5kg • 71 servings',price:3100,flavors:['Chocolate','Vanilla','Strawberry'],img:'assets/products/50.jpg'},
+{cat:'gainer',brand:'NUTRIVERSUM',name:'Gainer Pro',size:'5kg • 71 servings',price:3100,mkt:3500,flavors:['Chocolate','Vanilla','Strawberry'],img:'assets/products/50.jpg'},
 {cat:'gainer',brand:'OPTIMUM NUTRABOLICS',name:'Super Muscle Mass',size:'6.8kg • 30 servings',price:1550,img:'assets/products/51.jpg'},
 {cat:'carbs',brand:'AHMED ALI NUTRITION',name:'Carbo Fuel',size:'2kg',price:670,flavors:['Strawberry','Pineapple'],img:'assets/products/52.jpg'},
-{cat:'carbs',brand:'LEGEND LABS',name:'LLS Carb',size:'1.8kg • 36 servings',price:450,flavors:['Watermelon','Cotton Candy'],img:'assets/products/53.jpg'},
+{cat:'carbs',brand:'LEGEND LABS',name:'LLS Carb',size:'1.8kg • 36 servings',price:450,mkt:600,flavors:['Watermelon','Cotton Candy'],img:'assets/products/53.jpg'},
 {cat:'carbs',brand:'VERTEX',name:'Nutrition Carb',size:'1.5kg • 45 servings',price:450,img:'assets/products/54.jpg'},
 {cat:'carbs',brand:'NOVOGEN',name:'Carb',size:'1kg / 2kg',price:{'1kg':560,'2kg':670},flavors:['Watermelon','Mango'],img:'assets/products/55.jpg'},
 {cat:'carbs',brand:'LIONS NUTRITION',name:'Cream of Rice',size:'500g',price:230,img:'assets/products/56.jpg'},
 {cat:'amino',brand:'YAVA LABS',name:'EAA Complex',size:'300g',price:1450,flavors:['Raspberry','Lemon','Orange'],img:'assets/products/57.jpg'},
 {cat:'amino',brand:'MARVELOUS NUTRITION',name:'Maze Amino Acid Formula',size:'400g • 25 servings',price:1400,img:'assets/products/58.jpg'},
-{cat:'amino',brand:'MARVELOUS NUTRITION',name:'Glutamine',size:'300g • 60 servings',price:1150,img:'assets/products/59.jpg'},
+{cat:'amino',brand:'MARVELOUS NUTRITION',name:'Glutamine',size:'300g • 60 servings',price:1150,mkt:1300,img:'assets/products/59.jpg'},
 {cat:'amino',brand:'KEVIN LEVRONE',name:'Gold Glutamine',size:'300g',price:1150,img:'assets/products/60.jpg'},
 {cat:'amino',brand:'NUTRIVERSUM',name:'Amino Tablets',size:'350 tablets',price:1700,img:'assets/products/61.jpg'},
 {cat:'amino',brand:'AHMED ALI NUTRITION',name:'Beef Aminos',size:'300 tablets',price:830,img:'assets/products/62.jpg'},
-{cat:'pump',brand:'FARAH SECRETS',name:'Citrulline',size:'300g • 100 servings',price:1300,img:'assets/products/63.jpg'},
-{cat:'pump',brand:'FARAH SECRETS',name:'Arginine AKG',size:'300g • 100 servings',price:890,img:'assets/products/64.jpg'},
+{cat:'pump',brand:'FARAH SECRETS',name:'Citrulline',size:'300g • 100 servings',price:1300,mkt:1350,img:'assets/products/63.jpg'},
+{cat:'pump',brand:'FARAH SECRETS',name:'Arginine AKG',size:'300g • 100 servings',price:890,mkt:1050,img:'assets/products/64.jpg'},
 {cat:'pump',brand:'KAGED',name:'Citrulline',size:'200g • 100 servings',price:890,img:'assets/products/65.jpg'},
 {cat:'pump',brand:'AHMED ALI NUTRITION',name:'Pure Citrulline',size:'90g',price:450,img:'assets/products/66.jpg'},
 {cat:'pump',brand:'AHMED ALI NUTRITION',name:'Pure Beta-Alanine',size:'96g',price:450,img:'assets/products/67.jpg'},
 {cat:'pump',brand:'STRONG MUSCLE',name:'L-Citrulline DL-Malate',size:'150g • 30 servings',price:390,flavors:['Watermelon'],img:'assets/products/68.jpg'},
 {cat:'pump',brand:'NUTREX',name:'Research L-Arginine',size:'120 capsules',price:1150,img:'assets/products/69.jpg'},
-{cat:'pump',brand:'DY NUTRITION (DORIAN YATES)',name:'Blood and Guts Pre-Workout',size:'380g',price:1850,flavors:['Cola','Blueberry','Mango','Pear-Kiwi','Strawberry','Watermelon'],img:'assets/products/70.jpg'},
-{cat:'pump',brand:'REDCON1',name:'Total War Pre-Workout',size:'30 servings',price:1850,flavors:['Rainbow Candy','Watermelon','Toxic Twist','Baja Bomb'],img:'assets/products/71.jpg'},
+{cat:'pump',brand:'DY NUTRITION (DORIAN YATES)',name:'Blood and Guts Pre-Workout',size:'380g',price:1850,mkt:2100,flavors:['Cola','Blueberry','Mango','Pear-Kiwi','Strawberry','Watermelon'],img:'assets/products/70.jpg'},
+{cat:'pump',brand:'REDCON1',name:'Total War Pre-Workout',size:'30 servings',price:1850,mkt:2500,flavors:['Rainbow Candy','Watermelon','Toxic Twist','Baja Bomb'],img:'assets/products/71.jpg'},
 {cat:'pump',brand:'YAVA LABS',name:'PRE Pre-Workout',size:'الحجم قيد التأكيد',price:1550,img:'assets/products/72.jpg'},
 {cat:'pump',brand:'MM',name:'Evolution Pre-Workout',size:'15 / 30 servings',price:{'15 servings':910,'30 servings':1650},img:'assets/products/73.jpg'},
 {cat:'health',brand:'YAVA LABS',name:'Omega-3',size:'90 capsules',price:890,img:'assets/products/74.jpg'},
 {cat:'health',brand:'YAVA LABS',name:'Multivitamin',size:'60 capsules',price:890,img:'assets/products/75.jpg'},
-{cat:'health',brand:'YAVA LABS',name:'Joint Formula',size:'90 capsules',price:1000,img:'assets/products/76.jpg'},
+{cat:'health',brand:'YAVA LABS',name:'Joint Formula',size:'90 capsules',price:1000,mkt:1150,img:'assets/products/76.jpg'},
 {cat:'health',brand:'MARVELOUS NUTRITION',name:'Multivitamin',size:'60 servings',price:780,img:'assets/products/77.jpg'},
 {cat:'health',brand:'APPLIED NUTRITION',name:'Multivitamin',size:'الحجم قيد التأكيد',price:1500,img:'assets/products/78.jpg'},
 {cat:'health',brand:'SKELETON',name:'Magnesium Glycinate',size:'60 tablets',price:610,img:'assets/products/79.jpg'},
 {cat:'cutting',brand:'NUTRIVERSUM',name:'FLOW L-Carnitine Liquid 2500mg',size:'500ml',price:1550,flavors:['Orange','Pineapple'],img:'assets/products/80.jpg'},
 {cat:'cutting',brand:'UNIVERSAL NUTRITION',name:'Animal Cuts',size:'42 packs',price:3350,img:'assets/products/83.jpg'},
 {cat:'cutting',brand:'NUTREX',name:'Lipo-6 Black Ultra Concentrate',size:'60 capsules',price:1150,img:'assets/products/84.jpg'},
-{cat:'cutting',brand:'MUSCLETECH',name:'Hydroxycut Hardcore Elite',size:'100 capsules',price:1250,img:'assets/products/85.jpg'},
+{cat:'cutting',brand:'MUSCLETECH',name:'Hydroxycut Hardcore Elite',size:'100 capsules',price:1250,mkt:1400,img:'assets/products/85.jpg'},
 {cat:'cutting',brand:'NUTREX',name:'Lipo-6 Hers',size:'60 capsules',price:1300,img:'assets/products/86.jpg'},
-{cat:'cutting',brand:'MHP',name:'Xpel Herbal Diuretic',size:'80 capsules',price:1250,img:'assets/products/87.jpg'},
+{cat:'cutting',brand:'MHP',name:'Xpel Herbal Diuretic',size:'80 capsules',price:1250,mkt:1500,img:'assets/products/87.jpg'},
 {cat:'snack',brand:'MM',name:'Protein Cookie Dough',size:'الحجم قيد التأكيد',price:2700,flavors:['Chocolate','Cookies & Cream','Chocolate Caramel','Strawberry Cheesecake Velvet','Pistachio Cream','Vanilla Peanut Butter'],img:'assets/products/81.jpg'},
 {cat:'snack',brand:'MM',name:'Molten Cake Protein',size:'الحجم قيد التأكيد',price:2050,flavors:['Chocolate','Cookies & Cream'],img:'assets/products/82.jpg'}
 ];const labels={whey:'PROTEIN',creatine:'CREATINE',gainer:'MASS GAINER',carbs:'CARBS',amino:'AMINO ACIDS',pump:'PRE-WORKOUT & PUMP',cutting:'CUTTING FAT BURNER',health:'VITAMINS & HEALTH',snack:'PROTEIN SNACKS'};let category='all',cart=[];
 function pick(c){setCat(c,document.querySelector('.filter[data-cat="'+c+'"]'))}
 const egp=n=>n.toLocaleString('en-US')+' ج.م';
 // الخصم: 0.10 يعني 10%. لإلغاء الخصم خليها 0
-const DISCOUNT=0.10;
+const DISCOUNT=0;
+// mkt = سعر نفس المنتج ونفس الحجم في السوق (أقل سعر لقيناه عند المحلات التانية، ديسمبر 2026)
+const saveP=p=>p.mkt&&typeof p.price==='number'&&p.price&&p.mkt>p.price?Math.floor((p.mkt-p.price)/p.mkt*100):0;
+const mktHTML=p=>saveP(p)>=3?`<s class="was" title="سعر السوق">${egp(p.mkt)}</s> <span class="now">${egp(p.price)}</span>`:'';
 const off=n=>DISCOUNT?Math.floor(n*(1-DISCOUNT)/10)*10:n;
 const minRaw=p=>typeof p.price==='object'?Math.min(...Object.values(p.price)):p.price;
 function priceLabel(p){if(!p.price)return 'السعر عند التواصل';return (typeof p.price==='object'?'من ':'')+egp(off(minRaw(p)))}
-function priceHTML(p,raw){const pre=!raw&&typeof p.price==='object'?'من ':'';raw=raw||minRaw(p);if(!raw)return 'السعر عند التواصل';return DISCOUNT?`<s class="was">${egp(raw)}</s> <span class="now">${pre}${egp(off(raw))}</span>`:pre+egp(raw)}
+function priceHTML(p,raw){const pre=!raw&&typeof p.price==='object'?'من ':'';raw=raw||minRaw(p);if(!raw)return 'السعر عند التواصل';if(!DISCOUNT&&saveP(p)>=3)return mktHTML(p);return DISCOUNT?`<s class="was">${egp(raw)}</s> <span class="now">${pre}${egp(off(raw))}</span>`:pre+egp(raw)}
 function noPhoto(i){i.parentElement.innerHTML='<div class="no-photo">صورة العبوة قيد المطابقة</div>'}
 function setCat(c,b){category=c;document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));b.classList.add('active');render()}
-function render(){let q=document.getElementById('search').value.trim().toLowerCase();let list=products.filter(p=>(category==='all'||p.cat===category)&&(!q||(p.brand+' '+p.name+' '+p.size+' '+(p.flavors||[]).join(' ')+' '+labels[p.cat]).toLowerCase().includes(q)));document.getElementById('total').textContent=list.length+' منتج';document.getElementById('products').innerHTML=list.map((p)=>{let idx=products.indexOf(p);return `<article class="card"><div class="photo" onclick="openP(${idx})">${DISCOUNT&&p.price?`<span class="badge" dir="ltr">-${Math.round(DISCOUNT*100)}%</span>`:''}${p.img?`<img src="${p.img}" alt="${p.brand} ${p.name}" loading="lazy" onerror="noPhoto(this)">`:`<div class="no-photo">صورة العبوة الأصلية<br>قيد المطابقة</div>`}</div><div class="info"><div class="brandname">${p.brand}</div><h3 onclick="openP(${idx})">${p.name}</h3><div class="meta">${p.size}</div>${flavorLine(p)}<button class="more" onclick="openP(${idx})">التفاصيل والصور</button><div class="price">${priceHTML(p)}</div><button class="add" onclick="add(${idx})">أضف للسلة</button></div></article>`}).join('')||'<div class="empty">لا توجد نتائج مطابقة لبحثك.</div>'}
+function render(){let q=document.getElementById('search').value.trim().toLowerCase();let list=products.filter(p=>(category==='all'||p.cat===category)&&(!q||(p.brand+' '+p.name+' '+p.size+' '+(p.flavors||[]).join(' ')+' '+labels[p.cat]).toLowerCase().includes(q)));document.getElementById('total').textContent=list.length+' منتج';document.getElementById('products').innerHTML=list.map((p)=>{let idx=products.indexOf(p);return `<article class="card"><div class="photo" onclick="openP(${idx})">${DISCOUNT&&p.price?`<span class="badge" dir="ltr">-${Math.round(DISCOUNT*100)}%</span>`:saveP(p)>=3?`<span class="badge">وفّر <bdi dir="ltr">${saveP(p)}%</bdi></span>`:''}${p.img?`<img src="${p.img}" alt="${p.brand} ${p.name}" loading="lazy" onerror="noPhoto(this)">`:`<div class="no-photo">صورة العبوة الأصلية<br>قيد المطابقة</div>`}</div><div class="info"><div class="brandname">${p.brand}</div><h3 onclick="openP(${idx})">${p.name}</h3><div class="meta">${p.size}</div>${flavorLine(p)}<button class="more" onclick="openP(${idx})">التفاصيل والصور</button><div class="price">${priceHTML(p)}</div><button class="add" onclick="add(${idx})">أضف للسلة</button></div></article>`}).join('')||'<div class="empty">لا توجد نتائج مطابقة لبحثك.</div>'}
 const $=id=>document.getElementById(id);
 function sizes(p){const a=p.size.split(' / ');if(a.length<2)return [];const unit=a[a.length-1].replace(/^\d+\s*/,'');return a.map(x=>/^\d+$/.test(x)?x+' '+unit:x)}
 function rawPrice(p,s){return typeof p.price==='object'&&p.price?p.price[s]:p.price}
@@ -215,7 +218,7 @@ function openP(i){cur=i;const p=products[i];selF=p.flavors&&p.flavors.length===1
 function closeP(){document.body.classList.remove('pv');cur=null}
 function setF(v){selF=v;drawP()}function setS(v){selS=v;drawP()}
 function drawP(){const p=products[cur],inf=INFO[p.cat]||{},s=sizes(p),fl=p.flavors||[];const sv=(p.size.match(/(\d+)\s*servings?/i)||[])[1];const price=selS?sizePrice(p,selS):null;
-$('pmodal').innerHTML=`<button class="pclose" id="pclose" aria-label="إغلاق" onclick="closeP()">×</button><div class="pgrid"><div class="pimg"><img src="${p.img}" alt="${p.brand} ${p.name}" onclick="this.classList.toggle('z')"></div><div class="pbody"><div class="brandname">${p.brand}</div><h2>${p.name}</h2><div class="meta">${p.size}</div><div class="pprice">${selS?priceHTML(p,rawPrice(p,selS)):priceHTML(p)}</div>${DISCOUNT&&p.price?`<div class="pnote" style="color:#b3261e;font-weight:700">خصم ${Math.round(DISCOUNT*100)}% لفترة محدودة</div>`:''}<div class="pnote">السعر غير شامل الشحن</div>
+$('pmodal').innerHTML=`<button class="pclose" id="pclose" aria-label="إغلاق" onclick="closeP()">×</button><div class="pgrid"><div class="pimg"><img src="${p.img}" alt="${p.brand} ${p.name}" onclick="this.classList.toggle('z')"></div><div class="pbody"><div class="brandname">${p.brand}</div><h2>${p.name}</h2><div class="meta">${p.size}</div><div class="pprice">${selS?priceHTML(p,rawPrice(p,selS)):priceHTML(p)}</div>${DISCOUNT&&p.price?`<div class="pnote" style="color:#b3261e;font-weight:700">خصم ${Math.round(DISCOUNT*100)}% لفترة محدودة</div>`:saveP(p)>=3?`<div class="pnote" style="color:#b3261e;font-weight:700">أرخص من سعر السوق بـ<bdi dir="ltr">${saveP(p)}%</bdi> (السعر المشطوب = سعر نفس المنتج ونفس الحجم في محلات تانية)</div>`:''}<div class="pnote">السعر غير شامل الشحن</div>
 ${s.length?`<div class="plabel">اختار الحجم</div><div class="chips">${s.map(x=>`<button class="chip${x===selS?' on':''}" onclick="setS('${x.replace(/'/g,"\\'")}')" dir="rtl"><bdi>${x}</bdi> · <bdi>${egp(sizePrice(p,x))}</bdi></button>`).join('')}</div>`:''}
 ${fl.length?`<div class="plabel">النكهات (${fl.length})</div><div class="chips">${fl.map(x=>`<button class="chip${x===selF?' on':''}" onclick="setF('${x.replace(/'/g,"\\'")}')">${x}</button>`).join('')}</div>`:''}
 <button class="padd" onclick="addP()">أضف للسلة</button><div class="perr" id="perr" role="alert"></div>
